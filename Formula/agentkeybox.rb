@@ -1,9 +1,9 @@
 class Agentkeybox < Formula
   desc "Agent-oriented Vaultwarden client: use credentials without exposing values to agents"
   homepage "https://github.com/lengyuqu/agentkeybox"
-  url "https://github.com/lengyuqu/agentkeybox/releases/download/v0.2.0/akb-macos-arm64.tar.gz"
-  sha256 "dcdcc6bf0d6b731b950cb20d9205ea4973c96ec93bd0451f8f416aa213db0375"
-  version "0.2.0"
+  url "https://github.com/lengyuqu/agentkeybox/releases/download/v0.3.0/akb-macos-arm64.tar.gz"
+  sha256 "435ff2a214d0a637995e168b9d83032fa97d30032f9ebdc25db2465067f3d536"
+  version "0.3.0"
   license "GPL-3.0-only"
 
   def install
