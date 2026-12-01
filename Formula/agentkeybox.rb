@@ -1,9 +1,9 @@
 class Agentkeybox < Formula
   desc "Agent-oriented Vaultwarden client: use credentials without exposing values to agents"
   homepage "https://github.com/lengyuqu/agentkeybox"
-  url "https://github.com/lengyuqu/agentkeybox/releases/download/v0.1.1/akb-macos-arm64.tar.gz"
-  sha256 "76dadfe3235ac419b4cecc7af93759daf83e64abab08118a83b9fd3e4696ccca"
-  version "0.1.1"
+  url "https://github.com/lengyuqu/agentkeybox/releases/download/v0.2.0/akb-macos-arm64.tar.gz"
+  sha256 "dcdcc6bf0d6b731b950cb20d9205ea4973c96ec93bd0451f8f416aa213db0375"
+  version "0.2.0"
   license "GPL-3.0-only"
 
   def install
@@ -14,6 +14,6 @@ class Agentkeybox < Formula
   end
 
   test do
-    assert_match "AgentKeybox", shell_output("#{bin}/akb --version")
+    assert_equal version.to_s, shell_output("#{bin}/akb --version").split.first
   end
 end
